@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt - BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produtos</title>
+    <link rel="stylesheet" href="style10.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro de Produtos</h1>
+        <label for="nome">Nome do Produto</label>
+        <input type="text" id="nome">
+        <button onclick="cadastrar()">Cadastrar</button>
+        <button onclick="excluir()">Excluir último</button>
+        <button onclick="listar()">Listar</button>
+        <ul id="lista"></ul>
+        <p id="total">Total de produto: 0</p>
+    </div>
+    <script src="script10.js"></script>
+</body>
+</html>

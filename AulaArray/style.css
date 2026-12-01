@@ -1,0 +1,26 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: #eeee;
+}
+.container{
+    max-width: 400px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+input, button{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+}
+button{
+    background: #2563eb;
+    color: white;
+    border: 0;
+}
+li {
+    padding: 8px;
+    background: #eeee;
+}
